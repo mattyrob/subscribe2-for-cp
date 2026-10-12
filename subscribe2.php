@@ -3,7 +3,7 @@
 Plugin Name: Subscribe2 for ClassicPress
 Plugin URI: https://subscribe2.wordpress.com/subscribe2-html/
 Description: Comprehensive email subscription managment for post email notifications and all specifically for ClassicPress.
-Version: 12.0
+Version: 12.0.1
 Author: Matthew Robinson
 Author URI: https://subscribe2.wordpress.com/
 Premium URI: https://checkout.freemius.com/mode/dialog/plugin/5502/plan/8921/
