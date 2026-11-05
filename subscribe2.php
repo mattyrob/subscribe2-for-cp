@@ -59,7 +59,7 @@ if ( is_plugin_active_for_network( plugin_basename( __FILE__ ) ) ) {
 
 // our version number. Don't touch this or any line below
 // unless you know exactly what you are doing
-define( 'S2VERSION', '12.0' );
+define( 'S2VERSION', '12.0.1' );
 define( 'S2PLUGIN', __FILE__ );
 define( 'S2PATH', trailingslashit( __DIR__ ) );
 define( 'S2DIR', trailingslashit( dirname( plugin_basename( __FILE__ ) ) ) );

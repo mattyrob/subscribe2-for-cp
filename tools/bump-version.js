@@ -27,11 +27,8 @@ function bumpVer( version, type = 'patch' ) {
 		patch += 1;
 	}
 
-	if ( 'patch' === type ) {
-		return [ major, minor, patch ].join( '.' );
-	}
 
-	return [ major, minor ].join( '.' );
+	return [ major, minor, patch ].join( '.' );
 }
 
 function bumpPluginFile() {
