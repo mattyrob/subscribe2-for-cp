@@ -2,6 +2,7 @@
 	"name": "mattyrob/subscribe2-for-cp",
 	"license": "GPL-2.0-or-later",
 	"description": "ClassicPress is open source software you can use to create a beautiful website, blog, or app.",
+	"version": "1.0.0",
 	"keywords": [
 		"email", "subscription", "notifications"
 	],

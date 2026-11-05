@@ -34,7 +34,8 @@
 	},
 	"allowScripts": {
 		"gifsicle": true,
-		"optipng-bin": true,
-		"jpegtran-bin": true
+		"mozjpeg": true,
+		"jpegtran-bin": true,
+		"optipng-bin": true
 	}
 }
