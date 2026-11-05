@@ -201,9 +201,9 @@ module.exports = function( grunt ) {
 	grunt.registerTask( 'imagemin', async function () {
 		const done = this.async();
 		const imagemin = ( await import( 'imagemin' ) ).default;
-		const { default: optipng } = await import( 'imagemin-optipng' );
-		const { default: mozjpeg } = await import( 'imagemin-mozjpeg' );
-		const { default: gifsicle } = await import( 'imagemin-gifsicle' );
+		const optipng = ( await import( 'imagemin-optipng' ) ).default;
+		const mozjpeg = ( await import( 'imagemin-mozjpeg' ) ).default;
+		const gifsicle = ( await import( 'imagemin-gifsicle' ) ).default;
 
 		await imagemin( [ SOURCE_DIR + 'include/*.{png,jpg,gif,jpeg}' ], {
 			destination: SOURCE_DIR + 'include',
