@@ -149,7 +149,7 @@ module.exports = function( grunt ) {
 				},
 				'i18n-check': {
 					cwd: SOURCE_DIR,
-					command: `php ~/Plugins/scan-textdomain.php subscribe2-for-cp ~/Plugins/development/subscribe2-for-cp freemius,node_modules,vendor`
+					command: `php ~/Plugins/scan-textdomain.php --domain=subscribe2-for-cp --exclude=freemius,node_modules,vendor`
 				},
 				phpcs: {
 					cwd: SOURCE_DIR,

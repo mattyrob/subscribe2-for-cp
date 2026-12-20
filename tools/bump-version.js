@@ -27,7 +27,6 @@ function bumpVer( version, type = 'patch' ) {
 		patch += 1;
 	}
 
-
 	return [ major, minor, patch ].join( '.' );
 }
 
